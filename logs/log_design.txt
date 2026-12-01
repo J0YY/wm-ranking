@@ -1,0 +1,8 @@
+isotropic                      tr(Se Sa^-1)= 10.11   mean tau 0.906 ± 0.004   design formula 0.854   arcsin of realized cosine 0.906
+matched (∝ Sigma_e)            tr(Se Sa^-1)= 10.11   mean tau 0.866 ± 0.003   design formula 0.856   arcsin of realized cosine 0.867
+square root (∝ Sigma_e^1/2)    tr(Se Sa^-1)=  4.88   mean tau 0.928 ± 0.003   design formula 0.900   arcsin of realized cosine 0.927
+inverse (∝ Sigma_e^-1/2)       tr(Se Sa^-1)=101.59   mean tau 0.737 ± 0.009   design formula 0.635   arcsin of realized cosine 0.736
+
+Global lemma check (R4): affine order-equivalence on trajectory-level mixtures
+   Jh = 2J + 1                    tau on the 6 base policies +1.000; tau on 3000 mixtures +1.000
+   Jh = J + small perturbation    tau on the 6 base policies +1.000; tau on 3000 mixtures +0.967

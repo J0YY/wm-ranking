@@ -1,0 +1,21 @@
+true J range 5.909..6.886, spread sd 0.2606
+E1 identity max |lhs-rhs| = 9.78e-16; bound holds on all pairs
+   median actual 0.0120, contrast bound 0.1618, sum of per-policy errors 0.0713
+E2 Spearman corr with Kendall tau across 400 corrupted models:
+   one-step prediction error : -0.617
+   per-policy |J-Jhat| error  : -0.389
+   one-step contrast error    : -0.731
+E3 uniform contrast attenuation (no other error):
+   kappa=1-alpha=1.0: exact tau=1.000, median margin ratio=1.000, rollouts/policy for mean tau>=0.8: 300
+   kappa=1-alpha=0.7: exact tau=0.956, median margin ratio=0.687, rollouts/policy for mean tau>=0.8: 300
+   kappa=1-alpha=0.4: exact tau=0.956, median margin ratio=0.384, rollouts/policy for mean tau>=0.8: 3000
+   kappa=1-alpha=0.2: exact tau=0.934, median margin ratio=0.190, rollouts/policy for mean tau>=0.8: 10000
+   kappa=1-alpha=0.1: exact tau=0.912, median margin ratio=0.095, rollouts/policy for mean tau>=0.8: 30000
+E4 attenuation only on 'latent' states (where friction/mass would live):
+   alpha_L=0.00: P(model prefers S-policy | L truly better) = 0/28; P(model prefers L-policy | S truly better) = 0/21
+   alpha_L=0.50: P(model prefers S-policy | L truly better) = 16/28; P(model prefers L-policy | S truly better) = 0/21
+   alpha_L=0.80: P(model prefers S-policy | L truly better) = 24/28; P(model prefers L-policy | S truly better) = 0/21
+   alpha_L=0.95: P(model prefers S-policy | L truly better) = 28/28; P(model prefers L-policy | S truly better) = 0/21
+E5 fixed real-data budget for fitting Phat (tabular MLE + Dirichlet prior):
+   budget n=2000: on-policy (d_bar x pi_bar): tau=0.880±0.014; uniform over (s,a): tau=0.882±0.009; derived: d_bar x (lam+disagree) x uniform a: tau=0.877±0.012
+   budget n=8000: on-policy (d_bar x pi_bar): tau=0.919±0.006; uniform over (s,a): tau=0.918±0.011; derived: d_bar x (lam+disagree) x uniform a: tau=0.899±0.010

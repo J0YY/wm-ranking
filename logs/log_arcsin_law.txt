@@ -1,0 +1,29 @@
+gradient check: finite difference 0.084004, formula 0.084004
+
+E1  isotropic perturbations, eps=0.01: predicted vs measured mean Kendall tau
+   60 models, rho range 0.14..0.99
+   mean |predicted - measured| = 0.017  (mean sampling se 0.021)
+   correlation(predicted, measured) = 0.995
+   rho=+0.138  predicted +0.088  measured +0.101 ± 0.030
+   rho=+0.702  predicted +0.495  measured +0.468 ± 0.030
+   rho=+0.846  predicted +0.642  measured +0.620 ± 0.023
+   rho=+0.894  predicted +0.704  measured +0.726 ± 0.015
+   rho=+0.955  predicted +0.809  measured +0.823 ± 0.014
+
+E1b anisotropic perturbations (random covariance), eps=0.01
+   mean |predicted - measured| = 0.020  (mean se 0.020); corr 0.992
+
+E2  Monte Carlo noise on model scores, attenuated law
+   noise sd 0.0005: mean |pred - meas| = 0.024 (se 0.027); corr 0.985
+   noise sd 0.002: mean |pred - meas| = 0.026 (se 0.033); corr 0.947
+
+E4  where the first-order law breaks: same models, larger steps
+   eps=0.05: mean |pred - meas| = 0.027
+   eps=0.2: mean |pred - meas| = 0.016
+   eps=0.5: mean |pred - meas| = 0.019
+
+How demanding the law is: alignment needed for a target tau
+   tau=0.5: rho >= 0.707
+   tau=0.8: rho >= 0.951
+   tau=0.9: rho >= 0.988
+   tau=0.95: rho >= 0.997

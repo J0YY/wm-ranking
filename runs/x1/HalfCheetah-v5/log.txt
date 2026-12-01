@@ -1,0 +1,29 @@
+== X1 HalfCheetah-v5 base runs/sac/HalfCheetah-v5_s0/ckpt_0100000.zip D=1542 p=32 (Mon Nov 30 20:11:29 2026)
+   J0=1039.04; scanning eps with 128 antithetic pairs (regression)
+   eps=0.01: score sd 9.19 (0.88% of |J0|), linear share -0.078, cosine of the two halves -0.126  [206s]
+   eps=0.03: score sd 9.61 (0.92% of |J0|), linear share 0.125, cosine of the two halves 0.246  [382s]
+   eps=0.1: score sd 16.83 (1.62% of |J0|), linear share 0.502, cosine of the two halves 0.648  [549s]
+   eps=0.3: score sd 70.44 (6.78% of |J0|), linear share 0.090, cosine of the two halves 0.404  [718s]
+   eps=0.1 again with 256 pairs: linear share 0.381, cosine of the two halves 0.856
+J0=1039.04 eps=0.1 linear share of true variance 0.381
+pool 400: true score sd 18.08 (gradient samples gave 19.36); corr(true, linear prediction) 0.647; E[tau] of the linear prediction against the truth 0.463
+[1364s]
+   base100k@1000                            rho_eff +0.084 (cosine +0.306, model linear share 0.20) -> predicted +0.054 (finite-eps +0.030) measured +0.110  one-step 0.7629  value err 448.9  [345s]
+   base100k@4000                            rho_eff +0.107 (cosine +0.270, model linear share 0.42) -> predicted +0.069 (finite-eps +0.236) measured +0.183  one-step 0.4564  value err 37.2  [344s]
+   base100k@20000                           rho_eff +0.321 (cosine +0.815, model linear share 0.41) -> predicted +0.208 (finite-eps +0.498) measured +0.420  one-step 0.2148  value err 16.7  [389s]
+   base100k@20000+shrink_actions0.5         rho_eff +0.062 (cosine +0.145, model linear share 0.48) -> predicted +0.039 (finite-eps +0.093) measured +0.092  one-step 0.2148  value err 448.5  [573s]
+   base100k@20000+shrink_actions0.2         rho_eff +0.214 (cosine +0.414, model linear share 0.70) -> predicted +0.137 (finite-eps +0.157) measured +0.157  one-step 0.2148  value err 829.9  [753s]
+   base100k@20000+shrink_region0.2          rho_eff +0.118 (cosine +0.229, model linear share 0.70) -> predicted +0.076 (finite-eps +0.100) measured +0.127  one-step 0.2148  value err 326.1  [447s]
+   base100k@20000+reward_noise0.5           rho_eff +0.314 (cosine +0.895, model linear share 0.32) -> predicted +0.203 (finite-eps +0.532) measured +0.479  one-step 0.2148  value err 16.8  [299s]
+   base20k@2000                             rho_eff +0.148 (cosine +0.363, model linear share 0.44) -> predicted +0.095 (finite-eps +0.129) measured +0.156  one-step 0.5963  value err 104.3  [343s]
+   base20k@20000                            rho_eff +0.293 (cosine +0.842, model linear share 0.32) -> predicted +0.190 (finite-eps +0.466) measured +0.403  one-step 0.2241  value err 19.2  [374s]
+   base5k@10000                             rho_eff +0.271 (cosine +0.790, model linear share 0.31) -> predicted +0.175 (finite-eps +0.434) measured +0.356  one-step 0.3696  value err 40.4  [320s]
+   uniform50k@2000                          rho_eff -0.089 (cosine -0.194, model linear share 0.56) -> predicted -0.057 (finite-eps -0.024) measured -0.024  one-step 2.8394  value err 918.3  [292s]
+   uniform50k@20000                         rho_eff -0.078 (cosine -0.128, model linear share 0.97) -> predicted -0.050 (finite-eps -0.032) measured -0.054  one-step 1.6822  value err 653.7  [287s]
+   early60k@20000                           rho_eff -0.120 (cosine -0.317, model linear share 0.38) -> predicted -0.076 (finite-eps +0.007) measured -0.037  one-step 0.5037  value err 219.7  [290s]
+   late100k@20000                           rho_eff +0.179 (cosine +0.398, model linear share 0.53) -> predicted +0.114 (finite-eps +0.246) measured +0.210  one-step 0.4608  value err 101.8  [310s]
+   late100k@20000+shrink_actions0.5         rho_eff +0.045 (cosine +0.103, model linear share 0.50) -> predicted +0.029 (finite-eps +0.063) measured +0.135  one-step 0.4608  value err 179.4  [318s]
+   base20k_small@20000                      rho_eff +0.133 (cosine +0.278, model linear share 0.60) -> predicted +0.085 (finite-eps +0.134) measured +0.159  one-step 0.6865  value err 92.2  [98s]
+summary (arcsin rho_eff): 16 models; r=0.951 slope=1.70 intercept=+0.043 mean gap=0.100
+summary (finite-eps): 16 models; r=0.975 slope=0.82 intercept=+0.022 mean gap=0.041
+[7148s total]

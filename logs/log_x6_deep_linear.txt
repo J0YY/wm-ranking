@@ -1,0 +1,9 @@
+one-layer bound over 2,000 pairs: mean 4.33, max 9
+step size 2.79e-03 (scaled to the largest singular value of W_ls)
+ model           pairs flipping   flips > bound V   max flips   E[tau] at end   gain on slowest dim at end
+ one layer              35.8%            0 (0.0%)         3   +0.983       1.035
+ two layer s0=0.001    92.2%           55 (2.8%)         5   +0.983       1.035
+          worst pair: 4 flips against a bound of 3
+ two layer s0=0.01    92.1%           33 (1.7%)         5   +0.983       1.035
+ two layer s0=0.1     91.2%           16 (0.8%)         5   +0.983       1.035
+ two layer s0=1       71.5%           28 (1.4%)         5   +0.983       1.035

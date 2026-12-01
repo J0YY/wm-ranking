@@ -1,0 +1,37 @@
+# X0 smoothed-gradient estimators on the LQ system with rough true scores (wmrank/experiments/x0_smoothed.py <estimator> <M>)
+# Runs with the same M draw the same models, so stein and regression at M=256 compare like with like.
+
+## stein_256
+eps=0.00181; smoothed gradients from 256 antithetic pairs per side (512 evaluations), split in halves
+   rough amplitude on the true side 0.0: 16 models, r=0.952 slope=0.89 intercept=+0.011 mean gap=0.058; arcsin of the exact smooth rho instead: mean gap=0.029
+   rough amplitude on the true side 0.5: 14 models, r=0.950 slope=0.85 intercept=+0.025 mean gap=0.063; arcsin of the exact smooth rho instead: mean gap=0.064
+   rough amplitude on the true side 1.0: 12 models, r=0.908 slope=0.91 intercept=-0.007 mean gap=0.054; arcsin of the exact smooth rho instead: mean gap=0.180
+runtime 195 s
+
+## regression_128
+eps=0.00181; regression smoothed gradients from 128 antithetic pairs per side (256 evaluations), split in halves
+   rough amplitude on the true side 0.0: 9 models, r=0.960 slope=0.95 intercept=-0.006 mean gap=0.051; arcsin of the exact smooth rho instead: mean gap=0.036
+   rough amplitude on the true side 0.5: 12 models, r=0.976 slope=0.95 intercept=+0.003 mean gap=0.037; arcsin of the exact smooth rho instead: mean gap=0.065
+   rough amplitude on the true side 1.0: 12 models, r=0.900 slope=0.75 intercept=+0.005 mean gap=0.065; arcsin of the exact smooth rho instead: mean gap=0.127
+runtime 503 s
+
+## regression_256
+eps=0.00181; regression smoothed gradients from 256 antithetic pairs per side (512 evaluations), split in halves
+   rough amplitude on the true side 0.0: 16 models, r=0.991 slope=0.91 intercept=+0.018 mean gap=0.029; arcsin of the exact smooth rho instead: mean gap=0.029
+   rough amplitude on the true side 0.5: 14 models, r=0.992 slope=0.94 intercept=-0.004 mean gap=0.030; arcsin of the exact smooth rho instead: mean gap=0.064
+   rough amplitude on the true side 1.0: 12 models, r=0.989 slope=1.11 intercept=-0.027 mean gap=0.020; arcsin of the exact smooth rho instead: mean gap=0.180
+runtime 637 s
+
+## regression_512
+eps=0.00181; regression smoothed gradients from 512 antithetic pairs per side (1024 evaluations), split in halves
+   rough amplitude on the true side 0.0: 12 models, r=0.980 slope=0.93 intercept=+0.013 mean gap=0.031; arcsin of the exact smooth rho instead: mean gap=0.029
+   rough amplitude on the true side 0.5: 13 models, r=0.984 slope=0.94 intercept=+0.023 mean gap=0.025; arcsin of the exact smooth rho instead: mean gap=0.078
+   rough amplitude on the true side 1.0: 12 models, r=0.994 slope=1.07 intercept=-0.023 mean gap=0.017; arcsin of the exact smooth rho instead: mean gap=0.135
+runtime 708 s
+
+## stein_512
+eps=0.00181; smoothed gradients from 512 antithetic pairs per side (1024 evaluations), split in halves
+   rough amplitude on the true side 0.0: 12 models, r=0.979 slope=1.17 intercept=-0.039 mean gap=0.035; arcsin of the exact smooth rho instead: mean gap=0.029
+   rough amplitude on the true side 0.5: 13 models, r=0.979 slope=0.92 intercept=+0.029 mean gap=0.029; arcsin of the exact smooth rho instead: mean gap=0.078
+   rough amplitude on the true side 1.0: 12 models, r=0.992 slope=0.96 intercept=+0.011 mean gap=0.014; arcsin of the exact smooth rho instead: mean gap=0.135
+runtime 713 s

@@ -1,0 +1,54 @@
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+20000 eval_return -52.1 elapsed 437s
+40000 eval_return 497.0 elapsed 910s
+60000 eval_return 1655.8 elapsed 1390s
+80000 eval_return 2924.2 elapsed 1776s
+100000 eval_return 3729.0 elapsed 2167s
+120000 eval_return 4292.9 elapsed 2550s
+140000 eval_return 4514.5 elapsed 2933s
+160000 eval_return 4561.9 elapsed 3309s
+180000 eval_return 4799.9 elapsed 3682s
+200000 eval_return 4953.7 elapsed 4037s
+220000 eval_return 5146.1 elapsed 4409s
+240000 eval_return 5225.3 elapsed 4852s
+260000 eval_return 5463.9 elapsed 5264s
+280000 eval_return 5399.0 elapsed 5526s
+300000 eval_return 5612.2 elapsed 5811s
+320000 eval_return 5743.4 elapsed 6120s
+340000 eval_return 5890.1 elapsed 6407s
+360000 eval_return 6043.3 elapsed 6667s
+380000 eval_return 5914.5 elapsed 6927s
+400000 eval_return 6050.8 elapsed 7191s
+420000 eval_return 6062.3 elapsed 7451s
+440000 eval_return 6235.9 elapsed 7712s
+460000 eval_return 6370.4 elapsed 7972s
+480000 eval_return 6527.0 elapsed 8231s
+500000 eval_return 6467.3 elapsed 8488s
+520000 eval_return 6534.3 elapsed 8749s
+540000 eval_return 6558.0 elapsed 9021s
+560000 eval_return 6639.2 elapsed 9306s
+580000 eval_return 6654.2 elapsed 9587s
+600000 eval_return 6784.6 elapsed 9865s
+620000 eval_return 6793.7 elapsed 10146s
+640000 eval_return 7007.1 elapsed 10913s
+660000 eval_return 6948.2 elapsed 11751s
+680000 eval_return 6995.3 elapsed 48411s
+700000 eval_return 7100.0 elapsed 48715s
+720000 eval_return 7101.2 elapsed 49034s
+740000 eval_return 7105.9 elapsed 49364s
+760000 eval_return 7155.8 elapsed 49686s
+780000 eval_return 7219.5 elapsed 50009s
+800000 eval_return 7142.5 elapsed 50319s
+820000 eval_return 7432.1 elapsed 50617s
+840000 eval_return 7376.2 elapsed 50912s
+860000 eval_return 7524.2 elapsed 51208s
+880000 eval_return 7527.8 elapsed 51485s
+900000 eval_return 7667.9 elapsed 51767s
+920000 eval_return 7708.5 elapsed 52048s
+940000 eval_return 7683.1 elapsed 52327s
+960000 eval_return 7722.7 elapsed 52607s
+980000 eval_return 7825.2 elapsed 52886s
+1000000 eval_return 7879.1 elapsed 53149s

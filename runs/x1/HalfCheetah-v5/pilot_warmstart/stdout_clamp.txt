@@ -1,0 +1,26 @@
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+== X1 HalfCheetah-v5 base runs/sac/HalfCheetah-v5_s0/ckpt_0100000.zip D=1542 p=32 (Sun Nov 29 17:26:22 2026)
+J0=1039.04 eps=0.1 linear share of true variance 0.365
+pool 400: true score sd 18.17 (gradient samples gave 19.33); corr(true, linear prediction) 0.643; E[tau] of the linear prediction against the truth 0.471
+[1s]
+   base100k@1000                            rho_eff +0.037 (cosine +0.149, model linear share 0.17) -> predicted +0.023 measured +0.110  one-step 0.7629  value err 449.2  [187s]
+   base100k@4000                            rho_eff +0.117 (cosine +0.288, model linear share 0.46) -> predicted +0.075 measured +0.150  one-step 0.4564  value err 37.0  [189s]
+   base100k@20000                           rho_eff +0.326 (cosine +0.886, model linear share 0.37) -> predicted +0.212 measured +0.418  one-step 0.2148  value err 16.6  [166s]
+   base100k@20000+shrink_actions0.5         rho_eff +0.066 (cosine +0.164, model linear share 0.44) -> predicted +0.042 measured +0.089  one-step 0.2148  value err 448.8  [168s]
+   base100k@20000+shrink_actions0.2         rho_eff +0.253 (cosine +0.483, model linear share 0.75) -> predicted +0.163 measured +0.155  one-step 0.2148  value err 830.2  [167s]
+   base100k@20000+shrink_region0.2          rho_eff +0.114 (cosine +0.224, model linear share 0.70) -> predicted +0.073 measured +0.103  one-step 0.2148  value err 326.4  [159s]
+   base100k@20000+reward_noise0.5           rho_eff +0.307 (cosine +0.954, model linear share 0.28) -> predicted +0.198 measured +0.475  one-step 0.2148  value err 17.1  [159s]
+   base20k@2000                             rho_eff +0.107 (cosine +0.283, model linear share 0.39) -> predicted +0.068 measured +0.145  one-step 0.5963  value err 104.6  [159s]
+   base20k@20000                            rho_eff +0.288 (cosine +0.881, model linear share 0.29) -> predicted +0.186 measured +0.415  one-step 0.2241  value err 18.8  [158s]
+   base5k@10000                             rho_eff +0.236 (cosine +0.788, model linear share 0.25) -> predicted +0.152 measured +0.350  one-step 0.3696  value err 40.2  [162s]
+   uniform50k@2000                          rho_eff -0.057 (cosine -0.127, model linear share 0.55) -> predicted -0.036 measured -0.011  one-step 2.8394  value err 918.6  [158s]
+   uniform50k@20000                         rho_eff -0.099 (cosine -0.165, model linear share 0.98) -> predicted -0.063 measured -0.060  one-step 1.6822  value err 654.0  [155s]
+   early60k@20000                           rho_eff -0.172 (cosine -0.460, model linear share 0.38) -> predicted -0.110 measured -0.027  one-step 0.5037  value err 219.9  [158s]
+   late100k@20000                           rho_eff +0.186 (cosine +0.441, model linear share 0.49) -> predicted +0.119 measured +0.211  one-step 0.4608  value err 101.5  [173s]
+   late100k@20000+shrink_actions0.5         rho_eff +0.096 (cosine +0.213, model linear share 0.56) -> predicted +0.061 measured +0.135  one-step 0.4608  value err 179.6  [173s]
+   base20k_small@20000                      rho_eff +0.120 (cosine +0.266, model linear share 0.55) -> predicted +0.076 measured +0.153  one-step 0.6865  value err 92.5  [61s]
+
+summary: 16 models; r=0.918 slope=1.58 intercept=+0.053 mean gap=0.099  [2552s total]

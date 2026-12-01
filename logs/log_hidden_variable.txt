@@ -1,0 +1,39 @@
+Task: gap G=4, decision at t=6; window must have k >= 6 to see the evidence at the decision
+
+E1  true values and Bayes-optimal window-model values (random data)
+policy                             true    k=1    k=3    k=5    k=6    k=7
+fixed firm                        0.600  0.600  0.600  0.600  0.600  0.600
+fixed gentle                      0.600  0.600  0.600  0.600  0.600  0.600
+fixed random grip                 0.600  0.600  0.600  0.600  0.600  0.600
+adaptive                          0.790  0.550  0.550  0.550  0.790  0.790
+adaptive, noisy grip              0.694  0.550  0.550  0.550  0.694  0.694
+probes half the time              0.695  0.575  0.575  0.575  0.695  0.695
+probes, ignores evidence          0.550  0.550  0.550  0.550  0.550  0.550
+probes, grips against evidence    0.310  0.550  0.550  0.550  0.310  0.310
+Kendall tau vs truth:        -0.05  -0.05  -0.05   1.00   1.00
+Prediction P3 for 'adaptive' when k <= G+1: (s_hi+s_lo)/2 - c = 0.550
+
+E2  does the model rank 'adaptive' above 'fixed firm'? (truth: yes)  rows G, cols k=1..9
+       1  2  3  4  5  6  7  8  9
+G=0:   .  Y  Y  Y  Y  Y  Y  Y  Y   (threshold predicted at k=2)
+G=1:   .  .  Y  Y  Y  Y  Y  Y  Y   (threshold predicted at k=3)
+G=2:   .  .  .  Y  Y  Y  Y  Y  Y   (threshold predicted at k=4)
+G=3:   .  .  .  .  Y  Y  Y  Y  Y   (threshold predicted at k=5)
+G=4:   .  .  .  .  .  Y  Y  Y  Y   (threshold predicted at k=6)
+G=5:   .  .  .  .  .  .  Y  Y  Y   (threshold predicted at k=7)
+G=6:   .  .  .  .  .  .  .  Y  Y   (threshold predicted at k=8)
+
+E3  contrast at the decision, after seeing 'slip': value(gentle) - value(firm)
+prior(slippery)=0.5: true +0.480; model k=3: +0.000 (gain +0.00); model k=6: +0.480 (gain +1.00)
+prior(slippery)=0.3: true +0.353; model k=3: -0.240 (gain -0.68); model k=6: +0.353 (gain +1.00)
+
+E4  data from an adaptive expert instead of random play (k=3, G=4)
+fixed firm                       true 0.600  model 0.794
+fixed gentle                     true 0.600  model 0.794
+fixed random grip                true 0.600  model 0.794
+adaptive                         true 0.790  model 0.744
+adaptive, noisy grip             true 0.694  model 0.744
+probes half the time             true 0.695  model 0.769
+probes, ignores evidence         true 0.550  model 0.744
+probes, grips against evidence   true 0.310  model 0.744
+Kendall tau vs truth: 0.00

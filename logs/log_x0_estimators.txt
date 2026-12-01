@@ -1,0 +1,47 @@
+system n=12 m=4 H=300; base J0=-171.55; |P'g|=71.172; closed-loop radius 0.853
+eps=0.003914 chosen so the non-linear part is 10% of the score sd; true-score sd across the family is then 0.15% of |J0|
+
+A  real side: relative error of the antithetic subspace estimate against the exact gradient
+   h = 1.0    x eps: rel. error 7.05e-05, cosine 1.000000
+   h = 0.3    x eps: rel. error 6.35e-06, cosine 1.000000
+   h = 0.1    x eps: rel. error 7.05e-07, cosine 1.000000
+   h = 0.03   x eps: rel. error 6.34e-08, cosine 1.000000
+   h = 0.01   x eps: rel. error 6.91e-09, cosine 1.000000
+   h = 0.001  x eps: rel. error 1.32e-08, cosine 1.000000
+
+zoo: 40 models, sigma_w in [0.0, 0.03, 0.1, 0.3], exact rho from -0.16 to 0.99 (quartiles 0.28, 0.51, 0.62)
+
+B  alignment estimate with CRN finite differences, 50 initial states, 20 independent estimates per model
+   1 rollout(s) per initial state (3200 model rollouts per half):
+     sigma_w=0.0   rel. error of one half's gradient 0.000; debiased bias +0.0000, sd 0.0000, max |bias| 0.0000, failed 0%; naive bias +0.0000
+     sigma_w=0.03  rel. error of one half's gradient 0.018; debiased bias +0.0002, sd 0.0024, max |bias| 0.0009, failed 0%; naive bias +0.0002
+     sigma_w=0.1   rel. error of one half's gradient 0.041; debiased bias +0.0004, sd 0.0051, max |bias| 0.0019, failed 0%; naive bias +0.0001
+     sigma_w=0.3   rel. error of one half's gradient 0.048; debiased bias +0.0006, sd 0.0046, max |bias| 0.0021, failed 0%; naive bias +0.0002
+     single-estimate |error| over all models: mean 0.0028, 90th pct 0.0086, max 0.0214
+   4 rollout(s) per initial state (12800 model rollouts per half):
+     sigma_w=0.0   rel. error of one half's gradient 0.000; debiased bias +0.0000, sd 0.0000, max |bias| 0.0000, failed 0%; naive bias +0.0000
+     sigma_w=0.03  rel. error of one half's gradient 0.009; debiased bias -0.0001, sd 0.0013, max |bias| 0.0009, failed 0%; naive bias -0.0001
+     sigma_w=0.1   rel. error of one half's gradient 0.023; debiased bias -0.0003, sd 0.0024, max |bias| 0.0018, failed 0%; naive bias -0.0003
+     sigma_w=0.3   rel. error of one half's gradient 0.026; debiased bias +0.0002, sd 0.0022, max |bias| 0.0011, failed 0%; naive bias +0.0000
+     single-estimate |error| over all models: mean 0.0013, 90th pct 0.0032, max 0.0100
+   without CRN (fresh noise for every evaluation), sigma_w=0.3: rel. error of one gradient 91.5
+
+C  pool of 400 policies, E[tau] over 500 subsets of 20
+   exact model scores (no rollout noise)    40 models: r=0.986 slope=0.97 intercept=-0.010 mean gap=0.032
+   sampled scores, independent noise        30 models: r=0.890 slope=0.77 intercept=+0.035 mean gap=0.044; attenuation from 0.00 to 1.00; without the correction gap=0.148, with exact rho and the correction gap=0.044
+   sampled scores, CRN across policies      30 models: r=0.985 slope=0.95 intercept=-0.006 mean gap=0.037; attenuation from 1.00 to 1.00; without the correction gap=0.036, with exact rho and the correction gap=0.035
+
+E  larger steps, exact model scores: measured E[tau] against arcsin(exact rho)
+   non-linear share 0.03 (eps=0.00117, score sd 0.04% of |J0|): 40 models, r=0.988 slope=1.00 mean gap=0.031, mean measured minus predicted -0.021
+   non-linear share 0.1  (eps=0.00391, score sd 0.15% of |J0|): 40 models, r=0.987 slope=0.98 mean gap=0.033, mean measured minus predicted -0.023
+   non-linear share 0.25 (eps=0.0101, score sd 0.40% of |J0|): 40 models, r=0.984 slope=0.93 mean gap=0.040, mean measured minus predicted -0.028
+   non-linear share 0.5  (eps=0.0225, score sd 1.00% of |J0|): 40 models, r=0.970 slope=0.82 mean gap=0.061, mean measured minus predicted -0.046
+   non-linear share 1.0  (eps=0.121, score sd 1465602948544528.50% of |J0|): 40 models, r=0.693 slope=0.46 mean gap=0.147, mean measured minus predicted -0.088
+
+D  alignment from only M of the p directions (exact gradients, 200 random subsets of directions per model)
+   M= 4: mean |rho_M - rho| 0.296, 90th pct 0.645
+   M= 8: mean |rho_M - rho| 0.181, 90th pct 0.395
+   M=16: mean |rho_M - rho| 0.102, 90th pct 0.228
+   M=32: mean |rho_M - rho| 0.000, 90th pct 0.000
+
+runtime 5215 s

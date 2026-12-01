@@ -1,0 +1,7 @@
+arch      sigma        noise        1-step       normErr60        tanErr60
+residual   0.03    isotropic   0.108±0.013     0.125±0.007     0.454±0.076
+residual   0.03  normal-proj   0.103±0.006     0.118±0.005     0.420±0.106
+residual   0.10    isotropic   0.187±0.015     0.153±0.008     0.724±0.104
+residual   0.10  normal-proj   0.153±0.003     0.149±0.024     0.743±0.281
+plain      0.03    isotropic   0.126±0.005     0.146±0.027     0.716±0.226
+plain      0.03  normal-proj   0.113±0.008     0.126±0.003     0.578±0.093

@@ -1,0 +1,52 @@
+{
+  "seed": 0,
+  "n": 12,
+  "m": 4,
+  "H": 300,
+  "radius": 0.97,
+  "target_scale": 1.0,
+  "base_offset": 0.7,
+  "n_init": 50,
+  "p": 32,
+  "h_fracs": [
+    1.0,
+    0.3,
+    0.1,
+    0.03,
+    0.01,
+    0.001
+  ],
+  "h_frac": 0.1,
+  "n_models": 40,
+  "sigma_w_levels": [
+    0.0,
+    0.03,
+    0.1,
+    0.3
+  ],
+  "est_reps": 20,
+  "n_rep_levels": [
+    1,
+    4
+  ],
+  "pool": 400,
+  "subset_k": 20,
+  "n_subsets": 500,
+  "pool_seed_sets": 4,
+  "noise_pairs": 20,
+  "noise_reps": 8,
+  "M_levels": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "nonlin_target": 0.1,
+  "nonlin_sweep": [
+    0.03,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ]
+}

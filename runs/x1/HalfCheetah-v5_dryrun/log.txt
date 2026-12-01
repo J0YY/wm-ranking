@@ -1,0 +1,5 @@
+== X1 HalfCheetah-v5 base runs/sac/HalfCheetah-v5_s0/ckpt_0020000.zip D=1542 p=32 (Fri Nov 27 12:46:52 2026)
+   h=0.1 vs h=0.03: cosine of the two gradient estimates -0.2259, norm ratio 0.353
+   h=0.03 vs h=0.01: cosine of the two gradient estimates 0.0663, norm ratio 0.221
+   h=0.01 vs h=0.003: cosine of the two gradient estimates -0.0232, norm ratio 0.289
+   eps=0.01: score sd 3.45 (1641.40% of |J0|), non-linear share 13.450

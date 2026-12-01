@@ -1,0 +1,11 @@
+30 models from the toy; pool of 200 checkpoints per step size; E[tau] over 300 subsets of 12
+
+ eps   score sd   not linear   not in PDL   |tau - arcsin rho|   |tau - arcsin corr(L, L_hat)|
+ 0.05    0.13%       0.022       0.004               0.018                      0.014
+ 0.2     0.48%       0.117       0.017               0.030                      0.009
+ 0.5     1.27%       0.260       0.040               0.018                      0.010
+ 1.0     2.37%       0.453       0.081               0.017                      0.013
+ 2.0     4.00%       0.766       0.147               0.029                      0.012
+ 4.0     5.26%       1.386       0.232               0.026                      0.014
+
+the gap at eps = 0.05, where J is close to linear, is the sampling floor of this pool size

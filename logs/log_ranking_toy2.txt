@@ -1,0 +1,16 @@
+E1b median over pairs (all oracle quantities):
+   actual |gap error|                 0.0570
+   sum of simulation-lemma terms      3.4186
+   relative bound, c=mean residual    0.2067
+   contrast bound, TV x span          1.4838
+   contrast bound, exact first term   0.1373
+E2b matched one-step error, vary split between common-mode and contrast-collapse:
+   contrast share 0.00: one-step err 0.100, tau 0.911±0.006
+   contrast share 0.25: one-step err 0.100, tau 0.941±0.006
+   contrast share 0.50: one-step err 0.100, tau 0.958±0.005
+   contrast share 0.75: one-step err 0.100, tau 0.971±0.002
+   contrast share 1.00: one-step err 0.100, tau 0.978±0.000
+E5b checkpoint regime: policies share a base and differ on ~15% of states
+   fraction of states with disagreement>0.01: 0.12; true J sd 0.0363
+   n=1000: on-policy: 0.802±0.013; disagreement-only, uniform a: 0.884±0.007; mixture 50/50 (derived): 0.831±0.012
+   n=4000: on-policy: 0.856±0.009; disagreement-only, uniform a: 0.915±0.006; mixture 50/50 (derived): 0.890±0.010

@@ -1,0 +1,26 @@
+F1  learned action gain per action dimension at selected steps (theory: 1-(1-eta*sig2)^t)
+   t=    10: measured [0.996 0.796 0.098 0.024]  theory [0.999 0.803 0.096 0.025]
+   t=   107: measured [0.998 0.999 0.659 0.237]  theory [1.    1.    0.659 0.235]
+   t=  1051: measured [0.998 0.997 1.002 0.959]  theory [1.    1.    1.    0.928]
+   t= 10337: measured [0.998 0.996 1.003 1.035]  theory [1. 1. 1. 1.]
+   t=101670: measured [0.998 0.996 1.003 1.035]  theory [1. 1. 1. 1.]
+
+F4  Kendall tau over training: measured on 40 policies vs arcsin prediction
+   t=     3: tau +0.279  arcsin prediction +0.369  excess loss 0.0220
+   t=    32: tau +0.510  arcsin prediction +0.539  excess loss 0.0040
+   t=   319: tau +0.862  arcsin prediction +0.860  excess loss 0.0000
+   t=  3136: tau +0.992  arcsin prediction +0.990  excess loss 0.0000
+   t= 30847: tau +0.992  arcsin prediction +0.990  excess loss 0.0000
+   t=303399: tau +0.992  arcsin prediction +0.990  excess loss 0.0000
+F6  excess validation loss falls below 1% at t=5; tau first exceeds 0.9 at t=475
+    tau at the step where loss looks converged: +0.308
+
+F2  reversal bound over 2,000 random policy pairs
+   pairs with at least one reversal during training: 776/2000; bound violated: 0
+   max reversals observed 3, max bound 9
+
+F3/F5  time until a two-speed pair is ranked correctly, and the effect of more action noise
+   pair: fast contribution -0.40, slow contribution +1.20, true gap +0.80
+   slow-direction data variance 0.005: misranked until t=    159; predicted       162
+   slow-direction data variance 0.020: misranked until t=     41; predicted        40
+   slow-direction data variance 0.080: misranked until t=     10; predicted        10

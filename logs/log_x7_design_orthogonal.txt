@@ -1,0 +1,5 @@
+design                         tr(Se Sa^-1)  measured   trace  orthogonal
+isotropic                             10.11     0.906   0.854       0.905
+matched (∝ Sigma_e)                   10.11     0.866   0.856       0.873
+square root (∝ Sigma_e^1/2)            4.88     0.928   0.900       0.928
+inverse (∝ Sigma_e^-1/2)             101.59     0.737   0.635       0.774

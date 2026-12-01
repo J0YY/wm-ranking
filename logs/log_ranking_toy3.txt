@@ -1,0 +1,14 @@
+broad policies: Spearman correlation with tau
+   diagnostic                             exact-eval tau   noisy-eval tau
+   one-step prediction error              -0.640           -0.774
+   per-policy |J-Jhat|                    -0.329           -0.513
+   one-step contrast error                -0.742           -0.857
+   value-contrast alignment (scale-free)  +0.884           +0.683
+   value-contrast gain kappa              +0.559           +0.898
+checkpoint regime (localized): Spearman correlation with tau
+   diagnostic                             exact-eval tau   noisy-eval tau
+   one-step prediction error              -0.625           -0.715
+   per-policy |J-Jhat|                    -0.298           -0.500
+   one-step contrast error                -0.677           -0.787
+   value-contrast alignment (scale-free)  +0.812           +0.618
+   value-contrast gain kappa              +0.493           +0.846

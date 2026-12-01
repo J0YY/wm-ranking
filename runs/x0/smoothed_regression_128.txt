@@ -1,0 +1,5 @@
+eps=0.00181; regression smoothed gradients from 128 antithetic pairs per side (256 evaluations), split in halves
+   rough amplitude on the true side 0.0: 9 models, r=0.960 slope=0.95 intercept=-0.006 mean gap=0.051; arcsin of the exact smooth rho instead: mean gap=0.036
+   rough amplitude on the true side 0.5: 12 models, r=0.976 slope=0.95 intercept=+0.003 mean gap=0.037; arcsin of the exact smooth rho instead: mean gap=0.065
+   rough amplitude on the true side 1.0: 12 models, r=0.900 slope=0.75 intercept=+0.005 mean gap=0.065; arcsin of the exact smooth rho instead: mean gap=0.127
+runtime 503 s

@@ -1,0 +1,40 @@
+HalfCheetah-v5: 16 models, pool 400; true linear share on the pool 0.472 (in-sample, 33 parameters)
+model                                share  r_lin   r_nl   corr    tau A(corr) A(fin) A(rho_eff) A(cos)
+base100k@1000                         0.35 +0.406 +0.118 +0.180 +0.110  +0.115 +0.030     +0.054 +0.198
+base100k@4000                         0.70 +0.290 +0.451 +0.326 +0.183  +0.211 +0.236     +0.069 +0.174
+base100k@20000                        0.37 +0.777 +0.610 +0.631 +0.420  +0.435 +0.498     +0.208 +0.606
+base100k@20000+shrink_actions0.5      0.67 +0.203 +0.133 +0.149 +0.092  +0.095 +0.093     +0.039 +0.093
+base100k@20000+shrink_actions0.2      0.86 +0.321 +0.100 +0.217 +0.157  +0.139 +0.157     +0.137 +0.272
+base100k@20000+shrink_region0.2       0.83 +0.328 +0.196 +0.250 +0.127  +0.161 +0.100     +0.076 +0.147
+base100k@20000+reward_noise0.5        0.50 +0.816 +0.638 +0.686 +0.479  +0.481 +0.532     +0.203 +0.706
+base20k@2000                          0.54 +0.376 +0.184 +0.234 +0.156  +0.150 +0.129     +0.095 +0.237
+base20k@20000                         0.42 +0.806 +0.558 +0.608 +0.403  +0.416 +0.466     +0.190 +0.637
+base5k@10000                          0.40 +0.617 +0.610 +0.557 +0.356  +0.376 +0.434     +0.175 +0.580
+uniform50k@2000                       0.74 -0.153 +0.146 -0.032 -0.024  -0.020 -0.024     -0.057 -0.124
+uniform50k@20000                      0.95 -0.098 +0.038 -0.058 -0.054  -0.037 -0.032     -0.050 -0.082
+early60k@20000                        0.59 -0.330 +0.254 -0.049 -0.037  -0.031 +0.007     -0.076 -0.205
+late100k@20000                        0.60 +0.285 +0.462 +0.337 +0.210  +0.218 +0.246     +0.114 +0.261
+late100k@20000+shrink_actions0.5      0.72 +0.357 +0.086 +0.217 +0.135  +0.139 +0.063     +0.029 +0.066
+base20k_small@20000                   0.77 +0.329 +0.221 +0.251 +0.159  +0.162 +0.134     +0.085 +0.179
+
+correlation of r_lin and r_nl across models 0.67
+
+predicted against measured tau
+   (finite-eps and pool correlations agree across models at r=0.974, mean |difference| 0.054)
+   arcsin of the pool score correlation   r=0.997 slope=0.99 intercept=-0.006 mean gap=0.012
+   arcsin finite-eps (gradient sample)    r=0.975 slope=0.82 intercept=+0.022 mean gap=0.041
+   arcsin rho_eff (linear parts)          r=0.951 slope=1.70 intercept=+0.043 mean gap=0.100
+   arcsin of the gradient cosine          r=0.980 slope=0.58 intercept=+0.045 mean gap=0.101
+
+Spearman with tau (6 data sources resampled as groups, 2000 resamples; error metrics negated)
+   fin      +0.979  [+0.897, +1.000]
+   cos      +0.900  [+0.595, +0.988]
+   rho_eff  +0.921  [+0.595, +0.988]
+   value    +0.856  [+0.550, +1.000]
+   onestep  +0.542  [+0.197, +0.886]
+   fin minus value error: +0.124  [+0.000, +0.401]
+   cos minus value error: +0.044  [-0.122, +0.256]
+
+out-of-sample calibration
+   finite-eps slope, bootstrap over the 256 true directions: [0.75, 0.89]
+   pool halves, arcsin of Pearson on one against Kendall on the other (300 splits): slope median 0.93 [0.73, 1.19], mean gap median 0.044 [0.026, 0.079]
